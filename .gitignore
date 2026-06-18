@@ -1,0 +1,10 @@
+node_modules/
+vendor/
+storage/logs/
+
+*.log
+*.exe
+*.dll
+*.zip
+*.mp4
+*.map
